@@ -1,0 +1,30 @@
+Slooze Challenge: Data Engineering - EDA Summary
+==================================================
+
+                            Product Name            Price               Company                            Location  Cleaned Price (INR)
+count                                 37               37                    37                                  37         3.000000e+01
+unique                                36               28                    34                                  34                  NaN
+top     SS Industrial Centrifuge Machine  Get Price Quote  Singh Royal Industry  East Mohan Nagar, Amritsar, Punjab                  NaN
+freq                                   2                6                     2                                   2                  NaN
+mean                                 NaN              NaN                   NaN                                 NaN         2.675842e+09
+std                                  NaN              NaN                   NaN                                 NaN         1.460442e+10
+min                                  NaN              NaN                   NaN                                 NaN         1.200000e+01
+25%                                  NaN              NaN                   NaN                                 NaN         4.750000e+04
+50%                                  NaN              NaN                   NaN                                 NaN         1.550000e+05
+75%                                  NaN              NaN                   NaN                                 NaN         1.375000e+06
+max                                  NaN              NaN                   NaN                                 NaN         8.000090e+10
+
+Missing Values:
+Product Name           0
+Price                  0
+Company                0
+Location               0
+Cleaned Price (INR)    7
+
+Top 5 Locations:
+Location
+East Mohan Nagar, Amritsar, Punjab    2
+Maninagar, Ahmedabad, Gujarat         2
+Nagarwada, Vadodara, Gujarat          2
+Dundahera, Gurugram, Haryana          1
+Navagam, Bhavnagar, Gujarat           1
